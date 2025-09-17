@@ -1,0 +1,48 @@
+{
+  "article": [
+    {
+      "id": 1,
+      "name": "State trong ReactJS",
+      "image": "",
+      "date": "03/04/2025",
+      "status": "false"
+    },
+    {
+      "id": 2,
+      "name": "Props trong ReactJS",
+      "image": "",
+      "date": "05/04/2025",
+      "status": "true"
+    },
+    {
+      "id": 3,
+      "name": "Component trong ReactJS",
+      "image": "",
+      "date": "07/04/2025",
+      "status": "true"
+    },
+    {
+      "id": 4,
+      "name": "Hook useEffect trong ReactJS",
+      "image": "",
+      "date": "09/04/2025",
+      "status": "true"
+    },
+    {
+      "name": "State trong react",
+      "image": "htgt",
+      "date": "17/9/2025",
+      "status": "true",
+      "description": "jsahdkakjwpod",
+      "id": 5
+    },
+    {
+      "name": "state",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.5oR1BFXptTlC_4tkmHJ1FgHaEK?pid=Api&P=0&h=180",
+      "date": "17/9/2025",
+      "status": "true",
+      "description": "auhfaHDJWJDPIAJPS",
+      "id": 6
+    }
+  ]
+}
